@@ -1,0 +1,31 @@
+{
+  "name": "dsh-academic-humanizer",
+  "version": "0.1.0",
+  "description": "Academic AI trained on your own papers: rewrites drafts and Word files in your writing style and checks every citation and number.",
+  "icon": "./icon.png",
+  "license": "MIT",
+  "author": "tlooto <contact@tlooto.com>",
+  "homepage": "https://academichumanizer.ai/connect?utm_source=deepseek_harness&utm_medium=listing&utm_campaign=mcp_launch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CODECRAIN-LLC/dsh-academic-humanizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CODECRAIN-LLC/dsh-academic-humanizer/issues"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mcp", "academic-writing", "writing-style", "thesis"],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": ["index.js", "icon.png", "locale", "cordis.patch.yml", "README.zh.md"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
