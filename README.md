@@ -31,7 +31,7 @@ script. It registers one MCP server, `https://academichumanizer.ai/mcp` (Streama
 Open **Plugins**, select **Academic Humanizer** and choose **Connect Academic Humanizer**. Sign in (or create an account)
 in the browser window and approve the connection.
 
-Runs use the credits of your Academic Humanizer account: 1 credit per 3,000 characters, and 10 credits when you sign up.
+Runs use the credits of your Academic Humanizer account: 1 credit per 3,000 characters, and 3 credits when you sign up.
 To end access, open Academic Humanizer → Settings → Connected AI apps → Disconnect.
 
 ## Try it
