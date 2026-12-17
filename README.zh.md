@@ -23,7 +23,7 @@ dsh plugin --profile web add github:CODECRAIN-LLC/dsh-academic-humanizer
 
 打开**插件**页，选择 **Academic Humanizer**，点击**连接 Academic Humanizer**，在浏览器中登录（或注册）并同意连接。
 
-改写使用你 Academic Humanizer 账号中的点数：每 500 个字符 1 点，注册即送 10 点。如需断开，请在 Academic Humanizer 的 Settings → Connected AI apps 中点击 Disconnect。
+改写使用你 Academic Humanizer 账号中的点数：每 3,000 个字符 1 点，注册即送 10 点。如需断开，请在 Academic Humanizer 的 Settings → Connected AI apps 中点击 Disconnect。
 
 ## 试一试
 
